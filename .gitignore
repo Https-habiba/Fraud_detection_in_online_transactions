@@ -1,0 +1,5 @@
+# Ignore big data files
+*.csv
+*.xlsx
+*.zip
+*.parquet
